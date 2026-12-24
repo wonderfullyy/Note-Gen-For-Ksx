@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 3,
+  "updatedAt": "2026-12-24T09:54:19.541Z",
+  "updatedAtMs": 1798106059541,
+  "deviceId": "device_1798106059543_bwd720hqi",
+  "provider": "github",
+  "domains": [
+    "records",
+    "settings",
+    "conversations"
+  ],
+  "lastUploadedDomains": [
+    "settings"
+  ],
+  "domainStates": {
+    "settings": {
+      "updatedAt": "2026-12-24T09:54:19.541Z",
+      "updatedAtMs": 1798106059541,
+      "deviceId": "device_1798106059543_bwd720hqi"
+    }
+  },
+  "files": {
+    "records": [
+      ".data/tags.json",
+      ".data/marks.json",
+      ".data/canvases/index.json",
+      ".data/canvases/items"
+    ],
+    "settings": [
+      ".data/settings.json"
+    ],
+    "conversations": [
+      ".data/conversations/index.json",
+      ".data/conversations"
+    ],
+    "meta": ".data/meta.json"
+  },
+  "appVersion": "0.34.1"
+}
