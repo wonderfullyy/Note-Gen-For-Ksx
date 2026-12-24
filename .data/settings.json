@@ -91,7 +91,7 @@
   "agentPermissionMode": "ask",
   "gitlabUsername": "",
   "gitlabCustomUrl": "",
-  "autoSync": "120",
+  "autoSync": "5",
   "agentSystemPromptExtension": "",
   "darkMode": "system",
   "centerPanelVisible": true,
