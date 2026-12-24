@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-24T09:54:30.740Z",
-  "updatedAtMs": 1798106070740,
+  "updatedAt": "2026-12-24T09:54:59.980Z",
+  "updatedAtMs": 1798106099980,
   "deviceId": "device_1798106059543_bwd720hqi",
   "provider": "github",
   "domains": [
@@ -14,8 +14,8 @@
   ],
   "domainStates": {
     "settings": {
-      "updatedAt": "2026-12-24T09:54:30.740Z",
-      "updatedAtMs": 1798106070740,
+      "updatedAt": "2026-12-24T09:54:59.980Z",
+      "updatedAtMs": 1798106099980,
       "deviceId": "device_1798106059543_bwd720hqi"
     }
   },
